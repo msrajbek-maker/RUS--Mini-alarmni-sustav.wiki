@@ -9,8 +9,8 @@
 # Razvoj ugradbenih sustava ak.god 2024./2025
 ## Tehničko veleučilište u Zagrebu
 
-# Naziv projekta
+# Mini alarmni sustav
 
-##### Tim: 
-##### Ime tima
+##### Tim: Mario Šrajbek 
+
 
